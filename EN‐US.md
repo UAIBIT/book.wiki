@@ -20,9 +20,7 @@ We are creating a book of bitcoin.
 - [ ] How to become a volunteer?
 
 ## Getting Started
-- [[Getting-Started]]
-  - [[test]]
-  - [[Getting-Started-Configuration|Configuration]]
+- [[test]]
 
 ## Usage
 - [[Usage]]
