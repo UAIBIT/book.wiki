@@ -21,7 +21,7 @@ We are creating a book of bitcoin.
 
 ## Getting Started
 - [[Getting-Started]]
-  - [[Getting-Started-Installation|Installation]]
+  - [[test]]
   - [[Getting-Started-Configuration|Configuration]]
 
 ## Usage
