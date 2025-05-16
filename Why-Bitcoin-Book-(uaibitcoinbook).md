@@ -18,3 +18,11 @@ We are creating a book of bitcoin.
   - [ ] Interoperability
   - [ ] 
 - [ ] How to become a volunteer?
+
+## Getting Started
+- [[Getting-Started]]
+  - [[Getting-Started-Installation|Installation]]
+  - [[Getting-Started-Configuration|Configuration]]
+
+## Usage
+- [[Usage]]
