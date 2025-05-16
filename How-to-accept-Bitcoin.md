@@ -21,6 +21,8 @@ We are creating a book of bitcoin.
   - [ ] 
 - [ ] How to become a volunteer?
 # PT BR
-  
+Nos estamos criando
+## Primeiros passos
+bem legal
 ## Usage
 - [[Usage]]
