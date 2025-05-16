@@ -27,5 +27,3 @@ We are creating a book of bitcoin.
 Nos estamos criando
 ## Primeiros passos
 bem legal
-## Usage
-- [[Usage]]
