@@ -1,7 +1,9 @@
+
+
+# En Us
 Welcome to the book wiki!
 
 We are creating a book of bitcoin.
-
 - [ ] What is Uaibit?
 - [ ] How to Contribuite?
 - [ ] Mission
@@ -18,8 +20,6 @@ We are creating a book of bitcoin.
   - [ ] Interoperability
   - [ ] 
 - [ ] How to become a volunteer?
-# En Us
-
 # PT BR
   
 ## Usage
