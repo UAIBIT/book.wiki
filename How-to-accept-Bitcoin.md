@@ -18,11 +18,9 @@ We are creating a book of bitcoin.
   - [ ] Interoperability
   - [ ] 
 - [ ] How to become a volunteer?
+# En Us
 
 # PT BR
-- [[Getting-Started]]
-  - [[test]]
-  - [[Getting-Started-Configuration|Configuration]]
   
 ## Usage
 - [[Usage]]
