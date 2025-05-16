@@ -1,6 +1,9 @@
 
 
 # En Us
+
+## First steps
+so cool
 Welcome to the book wiki!
 
 We are creating a book of bitcoin.
