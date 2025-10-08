@@ -32,6 +32,7 @@ Nos estamos criando um curso de como aceitar bitcoin
 4. Hands on mapa do bitcoin
 5. Como destacar o seu negocio com Bitcoin?
 6. Como comprar e vender bitcoin?
+7. As camadas do Bitcoin
 
 
 ## Módulo 1 – Fundamentos do Bitcoin e da Economia Local
