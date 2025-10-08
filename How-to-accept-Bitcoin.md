@@ -24,6 +24,6 @@ We are creating a book of bitcoin.
   - [ ] 
 - [ ] How to become a volunteer?
 # PT BR
-Nos estamos criando
+Nos estamos criando um curso de como aceitar bitcoin
 ## Primeiros passos
 bem legal
