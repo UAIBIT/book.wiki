@@ -34,6 +34,7 @@ Nos estamos criando um curso de como aceitar bitcoin
 6. Como comprar e vender bitcoin?
 7. As camadas do Bitcoin
 8. Como declarar o Bitcoin
+9. Importancia da origin do Bitcoin
 
 ## Módulo 1 – Fundamentos do Bitcoin e da Economia Local
 
