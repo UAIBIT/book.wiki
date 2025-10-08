@@ -29,7 +29,7 @@ Nos estamos criando um curso de como aceitar bitcoin
 1. O que é o Bitoin?
 2. Porque aceitar Bitcoin?
 3. Como guardar o seu bitcoin?
-4. Guia basico de registro no mapa do bitcoin
+4. Hands on mapa do bitcoin
 5. Como destacar o seu negocio com Bitcoin?
 
 ## Primeiros passos
