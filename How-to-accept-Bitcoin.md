@@ -33,7 +33,7 @@ Nos estamos criando um curso de como aceitar bitcoin
 5. Como destacar o seu negocio com Bitcoin?
 6. Como comprar e vender bitcoin?
 7. As camadas do Bitcoin
-
+8. Como declarar o Bitcoin
 
 ## Módulo 1 – Fundamentos do Bitcoin e da Economia Local
 
