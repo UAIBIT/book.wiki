@@ -263,7 +263,7 @@ Ensinar comerciantes e empreendedores a **aceitar Bitcoin com segurança, simpli
   - Adesivos e placas  
   - Redes sociais  
   - Google Maps  
-  - BTCRadar  
+  - BTCMap  
 - Vantagem competitiva e fidelização de clientes cripto  
 - Como registrar sua loja no mapa global de estabelecimentos Bitcoin  
 - Futuro do Bitcoin e pagamentos instantâneos (Pix x Lightning)
