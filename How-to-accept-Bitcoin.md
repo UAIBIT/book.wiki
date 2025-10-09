@@ -80,6 +80,7 @@ We are creating a book of bitcoin.
   - Wallet of Satoshi POS
   - Blink POS  
   - CoinOS  
+  - Aqua + DePix
 - Como verificar a confirmação do pagamento
 
 🎬 **Exemplo prático:** Simulação de venda: cliente paga um café via Lightning e o comerciante confirma o recebimento em segundos.
