@@ -77,7 +77,7 @@ We are creating a book of bitcoin.
 - Exibição de QR Code fixo no balcão  
 - Ferramentas simples para comerciantes:
   - BTCPay Server  
-  - OpenNode  
+  - Wallet of Satoshi POS
   - Blink POS  
   - CoinOS  
 - Como verificar a confirmação do pagamento
