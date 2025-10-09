@@ -262,7 +262,6 @@ Ensinar comerciantes e empreendedores a **aceitar Bitcoin com segurança, simpli
 - Como comunicar que aceita Bitcoin:
   - Adesivos e placas  
   - Redes sociais  
-  - Google Maps  
   - BTCMap  
 - Vantagem competitiva e fidelização de clientes cripto  
 - Como registrar sua loja no mapa global de estabelecimentos Bitcoin  
