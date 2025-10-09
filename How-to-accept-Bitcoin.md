@@ -26,7 +26,7 @@ We are creating a book of bitcoin.
 # PT BR
 Nos estamos criando um curso de como aceitar bitcoin
 
-1. O que é o Bitoin?
+1. O que é o Bitcoin?
 2. Porque aceitar Bitcoin?
 3. Como guardar o seu bitcoin?
 4. Hands on mapa do bitcoin
