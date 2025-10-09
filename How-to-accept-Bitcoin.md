@@ -57,7 +57,7 @@ We are creating a book of bitcoin.
   - BlueWallet  
   - Phoenix  
   - Blink  
-  - Muun  
+  - Aqua  
 - Como receber e enviar pagamentos  
 - Cuidados com backup e segurança  
 - Entendendo endereços e QR Codes
