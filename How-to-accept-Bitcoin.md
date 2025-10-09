@@ -95,7 +95,7 @@ We are creating a book of bitcoin.
 - Por que algumas empresas preferem converter parte dos recebimentos  
 - Usando exchanges e soluções de liquidez:
   - Bipa  
-  - BitPreço  
+  - ByBit
   - Binance  
 - Transferindo para conta bancária  
 - Estratégias híbridas: guardar parte em BTC e converter parte
